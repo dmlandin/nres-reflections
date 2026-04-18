@@ -1,0 +1,20 @@
+# Source PDFs — kept local, not redistributed
+Source Material/
+pdfs/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
