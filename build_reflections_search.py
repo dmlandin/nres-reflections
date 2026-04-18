@@ -333,6 +333,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     padding-top: 20px;
     border-top: 1px solid var(--border);
   }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--accent);
+  }
+  footer a:hover { border-bottom-style: solid; }
 </style>
 </head>
 <body>
@@ -357,7 +363,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
   <div id="results" class="results"></div>
 
-  <footer>Built from the NRES Reflection Books · Click any card to expand</footer>
+  <footer>Built from the NRES Reflection Books · Click any card to expand · <a href="https://github.com/dmlandin/nres-reflections/issues/new" target="_blank" rel="noopener">Report a bug or request a feature</a></footer>
 </div>
 
 <script>
